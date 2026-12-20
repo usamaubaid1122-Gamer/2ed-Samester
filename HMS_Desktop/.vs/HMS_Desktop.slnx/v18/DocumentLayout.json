@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|d:\\m.usama\\2nd samester in uet\\oop_project\\hms_desktop\\hms_desktop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|solutionrelative:hms_desktop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|d:\\m.usama\\2nd samester in uet\\oop_project\\hms_desktop\\hms_desktop\\student\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|solutionrelative:hms_desktop\\student\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|d:\\m.usama\\2nd samester in uet\\oop_project\\hms_desktop\\hms_desktop\\student\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|solutionrelative:hms_desktop\\student\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|d:\\m.usama\\2nd samester in uet\\oop_project\\hms_desktop\\hms_desktop\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|solutionrelative:hms_desktop\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|d:\\m.usama\\2nd samester in uet\\oop_project\\hms_desktop\\hms_desktop\\mainmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|solutionrelative:hms_desktop\\mainmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\hms_desktop\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|solutionrelative:hms_desktop\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|d:\\m.usama\\2nd samester in uet\\oop_project\\hms_desktop\\hms_desktop\\student\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|solutionrelative:hms_desktop\\student\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|d:\\m.usama\\2nd samester in uet\\oop_project\\hms_desktop\\hms_desktop\\rooms\\roomrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|solutionrelative:hms_desktop\\rooms\\roomrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|d:\\m.usama\\2nd samester in uet\\oop_project\\hms_desktop\\hms_desktop\\rooms\\roomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|solutionrelative:hms_desktop\\rooms\\roomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|d:\\m.usama\\2nd samester in uet\\oop_project\\hms_desktop\\hms_desktop\\rooms\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C6922-285A-4128-E44A-A5B906CE9545}|HMS_Desktop\\HMS_Desktop.csproj|solutionrelative:hms_desktop\\rooms\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\.github\\copilot-instructions.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.github\\copilot-instructions.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainMenu.cs [Design]",
+              "DocumentMoniker": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\MainMenu.cs",
+              "RelativeDocumentMoniker": "HMS_Desktop\\MainMenu.cs",
+              "ToolTip": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\MainMenu.cs [Design]",
+              "RelativeToolTip": "HMS_Desktop\\MainMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T17:58:51.099Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainMenu.Designer.cs",
+              "DocumentMoniker": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\MainMenu.Designer.cs",
+              "RelativeDocumentMoniker": "HMS_Desktop\\MainMenu.Designer.cs",
+              "ToolTip": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\MainMenu.Designer.cs",
+              "RelativeToolTip": "HMS_Desktop\\MainMenu.Designer.cs",
+              "ViewState": "AgIAACMCAAAAAAAAAAAcwJwCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T16:59:01.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\MainMenu.cs",
+              "RelativeDocumentMoniker": "HMS_Desktop\\MainMenu.cs",
+              "ToolTip": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\MainMenu.cs",
+              "RelativeToolTip": "HMS_Desktop\\MainMenu.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAiwJAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:40:17.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Students.cs",
+              "DocumentMoniker": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\Student\\Students.cs",
+              "RelativeDocumentMoniker": "HMS_Desktop\\Student\\Students.cs",
+              "ToolTip": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\Student\\Students.cs",
+              "RelativeToolTip": "HMS_Desktop\\Student\\Students.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:20:06.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\Student\\StudentService.cs",
+              "RelativeDocumentMoniker": "HMS_Desktop\\Student\\StudentService.cs",
+              "ToolTip": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\Student\\StudentService.cs",
+              "RelativeToolTip": "HMS_Desktop\\Student\\StudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:34:07.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\Program.cs",
+              "RelativeDocumentMoniker": "HMS_Desktop\\Program.cs",
+              "ToolTip": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\Program.cs",
+              "RelativeToolTip": "HMS_Desktop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:29:21.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "copilot-instructions.md",
+              "DocumentMoniker": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\.github\\copilot-instructions.md",
+              "RelativeDocumentMoniker": ".github\\copilot-instructions.md",
+              "ToolTip": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\.github\\copilot-instructions.md",
+              "RelativeToolTip": ".github\\copilot-instructions.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-08T19:36:31.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\Student\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "HMS_Desktop\\Student\\StudentRepository.cs",
+              "ToolTip": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\Student\\StudentRepository.cs",
+              "RelativeToolTip": "HMS_Desktop\\Student\\StudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:19:57.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RoomRepository .cs",
+              "DocumentMoniker": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\Rooms\\RoomRepository .cs",
+              "RelativeDocumentMoniker": "HMS_Desktop\\Rooms\\RoomRepository .cs",
+              "ToolTip": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\Rooms\\RoomRepository .cs",
+              "RelativeToolTip": "HMS_Desktop\\Rooms\\RoomRepository .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:19:35.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RoomService.cs",
+              "DocumentMoniker": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\Rooms\\RoomService.cs",
+              "RelativeDocumentMoniker": "HMS_Desktop\\Rooms\\RoomService.cs",
+              "ToolTip": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\Rooms\\RoomService.cs",
+              "RelativeToolTip": "HMS_Desktop\\Rooms\\RoomService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:19:49.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Room.cs",
+              "DocumentMoniker": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\Rooms\\Room.cs",
+              "RelativeDocumentMoniker": "HMS_Desktop\\Rooms\\Room.cs",
+              "ToolTip": "D:\\M.Usama\\2nd Samester in Uet\\OOP_Project\\HMS_Desktop\\HMS_Desktop\\Rooms\\Room.cs",
+              "RelativeToolTip": "HMS_Desktop\\Rooms\\Room.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:33:13.585Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
